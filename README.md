@@ -7,6 +7,8 @@ An independent browser-based skill for reviewing and updating whereabouts in [WA
 >
 > The Python planner runs locally, but the agent may send its inputs and outputs to the provider. Before granting browser access, review the provider’s data use and retention settings. Share only what the task requires, sign in yourself and verify saved changes in Athlete Center.
 
+**New here?** This skill was tested in the **ChatGPT desktop app on macOS**. On GitHub, click **Code → Download ZIP**, then double-click the downloaded file on your Mac to unpack it. Give ChatGPT or another AI agent that can read files and use a browser access to the unpacked folder. Ask it, “Read the README and set up the Athlete Center skill for me. Open Athlete Center so I can sign in, then check next week’s calendar for missing or duplicate entries. Wait for my approval before making changes.” Sign in yourself when the browser opens.
+
 ## Start here
 
 1. Clone this repository or extract its ZIP. For Codex, place the `athlete-center` folder under `~/.codex/skills/` so that `~/.codex/skills/athlete-center/SKILL.md` exists. Check for an existing copy before replacing anything. Open a new chat and try `$athlete-center`. If unavailable, give the agent the repository and ask it to read [SKILL.md](athlete-center/SKILL.md) and this guide directly.
