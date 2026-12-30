@@ -1,0 +1,4 @@
+interface:
+  display_name: "Athlete Center"
+  short_description: "Plan and verify WADA whereabouts updates"
+  default_prompt: "Use $athlete-center to review my plans and update Athlete Center."
