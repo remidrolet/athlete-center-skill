@@ -2,6 +2,11 @@
 
 An independent browser-based skill for reviewing and updating whereabouts in [WADA Athlete Center](https://actr.wada-ama.org/). An agent reads the signed-in calendar, compares it with the athlete’s plans, applies authorized edits and checks the saved entries. The Python helper runs locally and only compares data.
 
+> [!WARNING]
+> **Privacy risk.** Using this skill can expose your personal information to your AI agent provider. Even a read-only check can send calendar text, screenshots or tool results containing your home address, travel plans, testing windows, phone number and building access instructions. These details can reveal where and when to find you.
+>
+> The Python planner runs locally, but the agent may send its inputs and outputs to the provider. Before granting browser access, review the provider’s data use and retention settings. Share only what the task requires, sign in yourself and verify saved changes in Athlete Center.
+
 ## Start here
 
 1. Clone this repository or extract its ZIP. For Codex, place the `athlete-center` folder under `~/.codex/skills/` so that `~/.codex/skills/athlete-center/SKILL.md` exists. Check for an existing copy before replacing anything. Open a new chat and try `$athlete-center`. If unavailable, give the agent the repository and ask it to read [SKILL.md](athlete-center/SKILL.md) and this guide directly.
@@ -55,3 +60,7 @@ Expect **edit**, **add**, **skip**, **inspect** in date order. Null means verifi
 Wait for the expected dialog or dated rows. A calendar briefly showing zero events can still be loading. If a save times out, reread the calendar before retrying. Check each affected day and adjacent dates for the intended venue or reason, no duplicate warnings, accurate slot and overnight details, and correct local times. Open saved entries to verify phone and instructions. Check Quarters for the displayed submission and compliance status. Report unresolved dates explicitly. Updating entries and submitting a quarter are separate actions.
 
 The live workflow covered calendar review, slot corrections, address-tag editing, training additions and a no-training recurrence correction. Travel and competition forms and quarterly submission were not tested end to end. No outgoing requests were captured.
+
+## License
+
+[MIT License](LICENSE)

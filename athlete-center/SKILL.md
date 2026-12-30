@@ -3,6 +3,8 @@ name: athlete-center
 description: Use for WADA Athlete Center whereabouts requests. Convert plain-language plans into calendar changes, review date ranges and recurring entries, and apply and verify authorized updates in the athlete's signed-in browser.
 ---
 
+Before first accessing a signed-in calendar, warn the athlete that the agent provider may receive personal whereabouts, contact details and access instructions through browser text, screenshots and tool results, even during read-only checks. Limit observations to the requested dates and fields. Use aliases in planner input and avoid exposing private details in tool output.
+
 Use the computer-use browser tool with https://actr.wada-ama.org/ and reuse a signed-in tab. Hand sign-in to the athlete if needed. Keep credentials, access instructions and personal contact details out of files and reports.
 
 ## Prepare a batch
