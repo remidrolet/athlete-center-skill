@@ -7,10 +7,10 @@ An independent browser-based skill for reviewing and updating whereabouts in [WA
 >
 > The Python planner runs locally, but the agent may send its inputs and outputs to the provider. Before granting browser access, review the provider’s data use and retention settings. Share only what the task requires, sign in yourself and verify saved changes in Athlete Center.
 
-**New here?** This skill was tested in the **ChatGPT desktop app on macOS**. If your AI agent can open GitHub links and use a browser, copy the message below into its chat. The agent can retrieve the files for you. Sign in to Athlete Center yourself when the browser opens.
+**New here?** This skill was tested in the **ChatGPT desktop app on macOS**. If your AI agent can open GitHub links and use a browser, copy the message below into its chat. The agent can retrieve the files for you. If your request requires signing in to Athlete Center, do that part yourself.
 
 ```text
-Open https://github.com/remidrolet/athlete-center-skill and read the README and athlete-center/SKILL.md. Retrieve the full athlete-center folder and set up the skill for me. Open Athlete Center so I can sign in, then check next week’s calendar for missing or duplicate entries. Show me what you find and wait for my approval before making changes.
+Open https://github.com/remidrolet/athlete-center-skill and read the README and athlete-center/SKILL.md. Retrieve the full athlete-center folder and set up the skill for me. Open Athlete Center and let me sign in if needed. Then ask what I’d like help with and wait for my answer before reviewing or changing any entries.
 ```
 
 **Prefer to download it yourself?** Click **Code → Download ZIP** on GitHub. On a Mac, double-click the ZIP to unpack it. Give your agent access to the unpacked folder and ask it to use that copy for the steps above.
@@ -21,11 +21,9 @@ Open https://github.com/remidrolet/athlete-center-skill and read the README and 
 2. The agent needs interactive browser control with access to the athlete's signed-in tab. Let the athlete handle login and MFA. Use an authorized session and the user's current instructions. A previous chat's approval applies only to the action it covered. Keep passwords, session data, phone numbers, access codes and personal schedules out of reusable files.
 3. Use Python 3.9+ with IANA time zone data for [plan.py](athlete-center/scripts/plan.py). If the system lacks time zone data, install the Python package `tzdata` in the agent's environment. [openai.yaml](athlete-center/agents/openai.yaml) supplies Codex display and invocation metadata. Other agents can read the Markdown and run the script directly.
 
-### First message for the receiving agent
+### First message after downloading the ZIP
 
-> Read README.md and athlete-center/SKILL.md. Use Athlete Center in my signed-in browser. Start with a read-only check of [dates]. Compare the daily training entry, overnight address and 60-minute slot against [my plan]. Show mismatches, proposed changes and the dates each recurring edit would affect. Wait for my approval before saving this batch. Verify every affected date afterward and report the quarter status. Leave quarterly submission to me.
-
-Replace the bracketed text with the relevant dates and plans. Always read the current calendar before acting.
+> Review README.md and athlete-center/SKILL.md in the folder I shared. Set up the skill. Open Athlete Center and let me sign in if needed. Then ask what I’d like help with and wait for my answer before reviewing or changing any entries.
 
 ## Test the planner offline
 
